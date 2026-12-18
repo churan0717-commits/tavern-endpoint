@@ -1,2 +1,0 @@
-# tavern-endpoint
-endpoint rendezvous
